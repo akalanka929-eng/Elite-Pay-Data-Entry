@@ -1,0 +1,6 @@
+{
+  "name": "ElitePay Recipient Data Portal",
+  "description": "Recipient Management and Google Apps Script Data Entry Portal with dynamic category creation, data record management, bank and branch routing, and 2-step deletion confirmation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
